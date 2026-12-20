@@ -4,7 +4,6 @@ A small first-person survival horror game I made in Unreal Engine 5.8.
 
 You spawn by a lake at night. Ghosts start rising out of the ground and coming for you. You have 3 minutes, and two ways to survive: kill 40 ghosts, or climb the hill and reach the golden sanctuary inside the castle. If your health runs out or the timer hits zero, you lose.
 
-[Gameplay video](ADD_YOUTUBE_LINK_HERE)
 
 ## Why I made it
 
