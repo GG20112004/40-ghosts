@@ -4,6 +4,12 @@ A small first-person survival horror game I made in Unreal Engine 5.8.
 
 You spawn by a lake at night. Ghosts start rising out of the ground and coming for you. You have 3 minutes, and two ways to survive: kill 40 ghosts, or climb the hill and reach the golden sanctuary inside the castle. If your health runs out or the timer hits zero, you lose.
 
+## Play it
+
+[Download for Windows (3.5 GB)](https://drive.google.com/file/d/1Bu8H7T4OSZ7LkrLCtYxAi3PB6K73H9Jc/view?usp=sharing)
+
+Windows only · unzip, then run ElectricDreamsSample.exe
+
 
 ## Why I made it
 
